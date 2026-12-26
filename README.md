@@ -1,7 +1,7 @@
 <h3>✨✨✨Bem vindo(a) ao meu Github!✨✨✨</h3>
 
 Meu nome é Thaís Caroline Silva.<br>
-Sou técnica em informática pelo Senac.<br>
+Sou técnica em informática pelo SENAC.<br>
 🌱 Atualmente estou estudando Python.<br>
 <!--🔭 Tenho conhecimento em desenvolvimento web front e backend.<br>-->
 📫 caroline.thais.dev@gmail.com 
@@ -9,10 +9,10 @@ Sou técnica em informática pelo Senac.<br>
 
 ![gif](https://user-images.githubusercontent.com/76595905/196978295-39fc6df6-f8a6-404b-9a57-2a97e048bb6f.gif)
 
-
+<!--
 <div display="inline">
 <img src="https://img.icons8.com/?size=512&id=46630&format=png" height="60em">
-<!--<img src="https://cdn-icons-png.flaticon.com/512/3670/3670396.png" height="50em">-->
+<!--<img src="https://cdn-icons-png.flaticon.com/512/3670/3670396.png" height="50em">
 <img src="https://cdn-icons-png.flaticon.com/512/919/919825.png" height="50em">
 <img src="https://cdn-icons-png.flaticon.com/512/919/919828.png" height="50em">
 <img src="https://cdn-icons-png.flaticon.com/512/524/524545.png" height="50em">
@@ -20,7 +20,7 @@ Sou técnica em informática pelo Senac.<br>
 <img src="https://cdn-icons-png.flaticon.com/512/919/919836.png" height="50em">
 <img src="https://cdn-icons-png.flaticon.com/512/603/603197.png" height="50em">
 <img src="https://cdn-icons-png.flaticon.com/512/919/919851.png" height="50em">
-</div>
+</div> 
 
 <!--Here are some ideas to get you started:
 
