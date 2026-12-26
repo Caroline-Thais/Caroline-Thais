@@ -1,9 +1,9 @@
 <h3>✨✨✨Bem vindo(a) ao meu Github!✨✨✨</h3>
 
 Meu nome é Thaís Caroline Silva.<br>
-Sou técnica em programação pelo Senac e curso Análise e desenvolvimento de sistemas (quarto período).<br>
-🌱 Atualmente estou estudando Spring/Spring Boot e wordpress.<br>
-🔭 Tenho conhecimento em desenvolvimento web front e backend.<br>
+Sou técnica em informática pelo Senac.<br>
+🌱 Atualmente estou estudando Python.<br>
+<!--🔭 Tenho conhecimento em desenvolvimento web front e backend.<br>-->
 📫 caroline.thais.dev@gmail.com 
 <!--<a href="mailto:caroline.thais.dev@gmail.com"><img src="https://cdn-icons.flaticon.com/png/512/5942/premium/5942471.png?token=exp=1651877834~hmac=125bb0f8997c5feb4bb50c11180dee80" height="45em" target="_blank"></a>-->
 
